@@ -5,6 +5,8 @@ try:
     import time, os, ctypes, requests
     from colorama import Fore, init
     import warnings, selenium, platform
+import utils.transport
+import utils.session
 except ImportError:
     input("Error while importing modules. Please install the modules in requirements.txt")
 
